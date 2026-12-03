@@ -1,24 +1,71 @@
 # Context Workbench
 
-Context Workbench is an early-stage project for engineering, evaluating, and improving the business context that feeds Databricks Genie Ontology. Its goal is to give teams a versioned source of truth for the definitions they own and a way to test whether Genie applies those definitions correctly.
+Context Workbench is the Git repo for engineering Servco's context layer on Databricks: the Domains, Pages, Metric Views and Genie Agents that let agentic clients (Sammy, ChatGPT, Claude, Databricks Apps) answer questions about Servco's 360 tables correctly.
 
-## What the workbench would do
+The repo does three jobs:
 
-A business definition can span a metric calculation, a data model, and guidance about how to interpret a question. The workbench would connect those pieces so a reviewer can see what changed, where the definition is used, and which answers should change as a result.
+- **Build.** It is the source of truth for every context layer artifact, plus the bundles, jobs and API scripts that deploy them. Where Databricks has no code-based deployment path, the definition still lives here and is applied by hand, so nothing exists only in the UI.
+- **Observe.** Benchmark results are recorded against each definition version, drift is checked between Git and what's deployed, and Page activity is read from the audit log.
+- **Optimize.** Changes to instructions, example SQL and mappings are tested against the same benchmark expectations before they ship.
 
-- Record business terms, metric definitions, and interpretation rules with an owner and scope.
-- Map definitions to the Databricks assets that implement or explain them, such as Unity Catalog metric views and curated Genie Agent instructions.
-- Review and publish updated context, with a record of the definitions and assets in each release.
-- Compare Genie’s answers with approved expectations using representative questions, held-out rephrasings, and edge cases.
+It adds one capability Databricks doesn't provide: **reviewing a change in business meaning.** A reviewer can see what changed, who approved it, which assets depend on it, and which benchmark answers should move.
 
-Evaluation results would guide improvements to mappings, examples, and instructions. Changes to business meaning would go through review by the definition’s owner.
+## How meaning is governed
 
-## Example: dealership sales pace
+- **The Metric View is the executable authority.** A KPI is defined once, in a Metric View. The workbench records which version was approved and detects drift; it never keeps a second copy of the formula.
+- **Approval history.** Each definition version is an append-only record with its effective date, approver, reason and authorizing policy. Superseded versions are kept, so the meaning behind a past report or answer can be reconstructed.
+- **Bindings.** Each approved definition links to the Metric View, Pages and Genie Agent configuration that implement or explain it.
+- **Benchmarks don't change meaning.** A better benchmark score can justify clearer instructions or a better mapping. Changing what a term means requires a decision from its business owner.
+- **Separate tracking.** JSM tracks the work; the workbench records the meaning decision.
 
-What counts toward May sales pace when a contract is signed on April 30 and the vehicle is delivered on May 1? The definition needs to specify which event counts as a sale, which date assigns it to a month, and how dealership closures affect the number of elapsed selling days.
+## Example: a change to sales pace
 
-The workbench would link those decisions to the assets Genie uses and to tests that expose differences between interpretations. If the business changes the qualifying event from signing to delivery, a reviewer could see which assets need updating and which expected answers should move.
+The approved definition of new-car sales pace counts completed new-vehicle sales through yesterday, dated by `sale_date` in Hawaii time, with a calendar-day projection to month end.
 
-## Project status
+Suppose the business proposes switching to selling days so that dealership closures don't distort pace. The workbench shows the Metric View, Pages and Genie Agent examples bound to the definition. It records the expected answers under both versions before any benchmark runs, including a store that closed for part of the month. The owner approves or rejects the change, and the approval is recorded with its effective date.
 
-The project is in exploration. The [seed discussion](seed.md) explains the initial direction. The [Reffy artifact](.reffy/artifacts/genie-ontology-context-workbench.md) develops the idea and sketches a first experiment with one sales-pace definition and one Genie Agent.
+## Reuse, not rebuild
+
+The build starts from existing Databricks accelerators rather than custom code:
+
+- [Genie Agent CI/CD example](https://github.com/databricks-solutions/databricks-blogposts/tree/main/2026-08-genie-agent-cicd) for versioning and deployment
+- [AI/BI Design-First Accelerator](https://github.com/databricks-solutions/databricks-aibi-design-first-accelerator) for generating assets from a KPI spec
+- [Genie Ontology Readiness](https://github.com/databricks-solutions/genie-ontology-readiness) for assessing the workspace
+- Native Genie Agent benchmarks for evaluation
+
+No custom application is built until the pilots show a gap these can't close. Each workbench capability is a gap-filler: when Databricks ships it natively, we move to the native feature and delete ours.
+
+| Workbench capability | Remove it when Databricks provides |
+| --- | --- |
+| Approval history | Versioned, approvable definitions in Unity Catalog (for example, Page or Metric View certification with history) |
+| Drift checks | Native comparison of Git and deployed state for Metric Views, Pages and Genie Agents |
+| Bindings | Native lineage from a Page or definition to the assets that implement it |
+
+## Current phase
+
+1. **Phase 1: Adora marketing proof of concept.** One Domain, one or two Metric Views, one Genie Agent with an attached volume, and a handful of Pages. This phase tests the build method, not business discovery. It's done when every artifact rebuilds from Git into a clean schema, the benchmark pass rate is recorded, and CorrDyn has reviewed the build.
+2. **Phase 2: Auto Distribution.** Floorplan days first, then landed cost.
+3. **Later.** Automated change proposals from daily scans of Databricks assets.
+
+The full plan is in *Implementing the Context Layer with Auto Distribution* (v3, Nov 25, 2026).
+
+## Ownership
+
+Roberto Delgado owns discovery and engineering in Phase 1. CorrDyn owns the primary tables. Data stewards in each business area take over confirming meaning in later phases, once earlier phases show the method works. MANAGE PAGES on each Domain is limited to the data team.
+
+## Repository layout (proposed for Phase 1)
+
+```
+domains/        Domain definitions and governed tags
+metric_views/   Metric View YAML, deployed by a bundle-managed SQL job
+genie_agents/   Serialized Genie Agent configuration: instructions, example SQL, benchmarks
+pages/          One Markdown file per Page
+volumes/        Documents for Genie Agent volumes, or pointers to their sources
+definitions/    Approval history and bindings
+.reffy/         Design notes and planning
+```
+
+## Terms
+
+- *Context Workbench* is this repo. It is not Databricks' Genie Workbench app, which it uses for evaluating Genie Agents.
+- *Genie Ontology* refers to the Databricks feature. The thing this repo builds is the context layer.
