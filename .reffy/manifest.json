@@ -1,7 +1,7 @@
 {
   "version": 1,
   "created_at": "2026-11-24T21:41:14.752Z",
-  "updated_at": "2026-11-25T01:08:31.629Z",
+  "updated_at": "2026-12-04T01:34:23.359Z",
   "project_id": "context-workbench",
   "workspace_ids": [
     "nuveris-v1"
@@ -39,6 +39,97 @@
       "tags": [],
       "created_at": "2026-11-25T00:42:19.415Z",
       "updated_at": "2026-11-25T00:42:19.415Z"
+    },
+    {
+      "id": "e81ca2d5-49ae-4bcc-9fe5-ede7d8366b8c",
+      "name": "REQ 2200",
+      "filename": "REQ-2200.md",
+      "kind": "note",
+      "mime_type": "text/markdown",
+      "size_bytes": 6248,
+      "tags": [],
+      "created_at": "2026-12-03T22:46:57.060Z",
+      "updated_at": "2026-12-04T00:48:39.095Z",
+      "related_changes": [
+        "build-adora-marketing-context-poc"
+      ],
+      "derived_outputs": [
+        ".reffy/reffyspec/changes/build-adora-marketing-context-poc/proposal.md",
+        ".reffy/reffyspec/changes/build-adora-marketing-context-poc/tasks.md",
+        ".reffy/reffyspec/changes/build-adora-marketing-context-poc/design.md",
+        ".reffy/reffyspec/changes/build-adora-marketing-context-poc/specs/build-adora-marketing-context-poc/spec.md"
+      ]
+    },
+    {
+      "id": "8acc2e26-130d-4146-bf31-6e0755de5013",
+      "name": "domain first context workbench",
+      "filename": "domain-first-context-workbench.md",
+      "kind": "note",
+      "mime_type": "text/markdown",
+      "size_bytes": 4991,
+      "tags": [],
+      "created_at": "2026-12-03T22:51:32.977Z",
+      "updated_at": "2026-12-04T00:48:39.095Z",
+      "related_changes": [
+        "build-adora-marketing-context-poc"
+      ],
+      "derived_outputs": [
+        ".reffy/reffyspec/changes/build-adora-marketing-context-poc/proposal.md",
+        ".reffy/reffyspec/changes/build-adora-marketing-context-poc/tasks.md",
+        ".reffy/reffyspec/changes/build-adora-marketing-context-poc/design.md",
+        ".reffy/reffyspec/changes/build-adora-marketing-context-poc/specs/build-adora-marketing-context-poc/spec.md"
+      ]
+    },
+    {
+      "id": "52ad2533-c01d-4562-8b58-74a19e61dfe5",
+      "name": "Adora_Genie_One_Baseline_2026 12 03",
+      "filename": "Adora_Genie_One_Baseline_2026-12-03.md",
+      "kind": "note",
+      "mime_type": "text/markdown",
+      "size_bytes": 15511,
+      "tags": [],
+      "created_at": "2026-12-03T23:07:12.661Z",
+      "updated_at": "2026-12-04T00:48:39.095Z",
+      "related_changes": [
+        "build-adora-marketing-context-poc"
+      ],
+      "derived_outputs": [
+        ".reffy/reffyspec/changes/build-adora-marketing-context-poc/proposal.md",
+        ".reffy/reffyspec/changes/build-adora-marketing-context-poc/tasks.md",
+        ".reffy/reffyspec/changes/build-adora-marketing-context-poc/design.md",
+        ".reffy/reffyspec/changes/build-adora-marketing-context-poc/specs/build-adora-marketing-context-poc/spec.md"
+      ]
+    },
+    {
+      "id": "5cb76c88-8b08-4e5d-9577-5225a720783d",
+      "name": "Marketing_POC_Friday_Readout_v2",
+      "filename": "Marketing_POC_Friday_Readout_v2.md",
+      "kind": "note",
+      "mime_type": "text/markdown",
+      "size_bytes": 10051,
+      "tags": [],
+      "created_at": "2026-12-03T23:18:25.170Z",
+      "updated_at": "2026-12-04T01:34:22.936Z",
+      "related_changes": [
+        "build-adora-marketing-context-poc"
+      ],
+      "derived_outputs": [
+        ".reffy/reffyspec/changes/build-adora-marketing-context-poc/proposal.md",
+        ".reffy/reffyspec/changes/build-adora-marketing-context-poc/tasks.md",
+        ".reffy/reffyspec/changes/build-adora-marketing-context-poc/design.md",
+        ".reffy/reffyspec/changes/build-adora-marketing-context-poc/specs/build-adora-marketing-context-poc/spec.md"
+      ]
+    },
+    {
+      "id": "1916d40d-e6e7-4d75-ae1f-d718746aeee5",
+      "name": "adora_data_analysis_summary",
+      "filename": "adora_data_analysis_summary.md",
+      "kind": "note",
+      "mime_type": "text/markdown",
+      "size_bytes": 7185,
+      "tags": [],
+      "created_at": "2026-12-04T00:56:13.931Z",
+      "updated_at": "2026-12-04T00:56:13.931Z"
     }
   ]
 }

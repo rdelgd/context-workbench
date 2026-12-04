@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "config": {
+    "sample_questions": [
+      {
+        "id": "10000000000000000000000000000001",
+        "question": ["Show weekly spend and click-through rate during the previous complete month."]
+      }
+    ]
+  },
+  "data_sources": {
+    "metric_views": [{"identifier": "__METRIC_VIEW__"}],
+    "volumes": [
+      {
+        "path": "__ADORA_VOLUME__",
+        "description": ["Adora documentation. Use it to explain dataset scope and metric terminology."]
+      }
+    ]
+  },
+  "instructions": {
+    "text_instructions": [
+      {
+        "id": "20000000000000000000000000000001",
+        "content": [
+          "Use the Adora Metric View measures. Ask for the ranking metric or period if it is needed and unspecified.",
+          "Distinguish Meta View Content events from attributed offline purchases. If lead attribution or revenue is unavailable, explain the gap and avoid proxies.",
+          "Use documented Marketing ownership and cite its source. If ownership is unclear, ask for clarification. Never infer ownership from names, HR records, or campaign performance."
+        ]
+      }
+    ]
+  }
+}
