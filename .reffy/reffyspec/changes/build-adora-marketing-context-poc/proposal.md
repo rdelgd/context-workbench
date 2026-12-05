@@ -7,6 +7,7 @@ The December 3 Genie One baseline found inconsistent cost per offline purchase, 
 ## What Changes
 
 - Create the Marketing Domain, one Adora Page and three marketing-arm Pages, one Adora Metric View, and one Genie Agent with the Metric View and the Adora document Volume, all for the dev POC. Keep definitions, configuration, rebuild steps, and evaluation evidence under `domains/marketing/`.
+- Version and deploy the relationships that make these assets a context layer. Prove that Git can recreate Marketing Domain membership and Adora Page links alongside the Agent's configured sources, then read them back to detect drift.
 - Demonstrate REST create, incremental update, and delete on a disposable Domain and one Page. Record before and after state, any UI steps, and the decision to revisit the approach if update or delete requires ClickOps.
 - Grade the saved Genie One baseline and run the same ten questions against the curated Agent with the Metric View, then with Domain and Page context available. Check institutional answers and Page use, and verify effective business-user access to Workday and raw marketing data.
 - Complete the Friday readout with the actual state, findings, open decisions, and next steps. Finish outstanding assets and evaluations, get CorrDyn review, update the v3 build guide, and close DGTL-14738 when the evidence and follow-up decisions are recorded.

@@ -1,0 +1,9 @@
+{
+  "workspace_id": 4192082222593323,
+  "domain": "domains/b0f2cf99-c777-4d99-bed5-b841317da14e",
+  "domain_tag": "Marketing POC Dev",
+  "page": "pages/cdbeabc3-b9e9-4fcf-8383-8d9f3b2af5a4",
+  "metric_view": "hawaii_dev.adora.adora_poc_kpis",
+  "agent": "01f1ef7eab2312d291a8aa5b1b4e338a",
+  "volume": "/Volumes/hawaii_dev/context/managed__volume__context__marketing"
+}

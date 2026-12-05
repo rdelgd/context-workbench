@@ -18,6 +18,25 @@ The POC SHALL version its definitions, configuration, dependencies, and rebuild 
 - **THEN** the draft assets identify their source and assumptions, mark the gaps, and record an owner or next action
 - **AND** the Pages remain scoped to the dev POC pending Marketing confirmation
 
+### Requirement: Rebuild and verify context layer relationships
+
+The POC SHALL version the intended relationships between the Marketing Domain, Adora Page, Metric View, Genie Agent, and document Volume. The build SHALL apply them through supported interfaces and verify the deployed connections against Git. A relationship that cannot be applied or verified SHALL be recorded as an open POC gap with the supporting evidence.
+
+#### Scenario: Build the relationships after asset creation
+
+- **GIVEN** the Git relationship definitions and resolved dev asset IDs
+- **WHEN** the build applies and reads back the relationships
+- **THEN** the Marketing Domain tag identifies the Adora Metric View and Genie Agent
+- **AND** the Adora Page's Related Assets identify the Metric View and Agent, or an unsupported link is recorded as a gap
+- **AND** the Agent's configured sources identify the Metric View and managed document Volume
+- **AND** applying the same Git revision again preserves the relationships without duplicates
+
+#### Scenario: Detect a relationship that has drifted
+
+- **GIVEN** a recorded Git revision and a previously verified relationship
+- **WHEN** a managed tag, Page link, or Agent source binding is missing or differs in dev
+- **THEN** the comparison identifies the relationship and records the observed state and disposition
+
 ### Requirement: Scope the Agent and make KPI behavior explicit
 
 The Metric View SHALL define distinct View Content and offline purchase measures and a single cost-per-offline-purchase measure. The Genie Agent SHALL use the scoped Adora Metric View, document ranking and date defaults or ask for clarification, and handle missing evidence without inferring campaign ownership or substituting View Content for leads or sales.

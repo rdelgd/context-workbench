@@ -14,7 +14,7 @@ It adds one capability Databricks doesn't provide: **reviewing a change in busin
 
 - **The Metric View is the executable authority.** A KPI is defined once, in a Metric View. The workbench records which version was approved and detects drift; it never keeps a second copy of the formula.
 - **Approval history.** Each definition version is an append-only record with its effective date, approver, reason and authorizing policy. Superseded versions are kept, so the meaning behind a past report or answer can be reconstructed.
-- **Bindings.** Each approved definition links to the Metric View, Pages and Genie Agent configuration that implement or explain it.
+- **Relationships.** Context Workbench versions and verifies how the assets work together. A definition's bindings identify the Metric View, Pages, and Genie Agent that implement or explain it. The build also records Domain membership, Page related assets and sources, and the Agent's configured sources so a rebuild preserves those connections.
 - **Benchmarks don't change meaning.** A better benchmark score can justify clearer instructions or a better mapping. Changing what a term means requires a decision from its business owner.
 - **Separate tracking.** JSM tracks the work; the workbench records the meaning decision.
 
@@ -43,7 +43,7 @@ No custom application is built until the pilots show a gap these can't close. Ea
 
 ## Current phase
 
-1. **Phase 1: Adora marketing proof of concept.** One Domain, one or two Metric Views, one Genie Agent with an attached volume, and a handful of Pages. This phase tests the build method, not business discovery. It's done when every artifact rebuilds from Git into a clean schema, the benchmark pass rate is recorded, and CorrDyn has reviewed the build.
+1. **Phase 1: Adora marketing proof of concept.** One Domain, one or two Metric Views, one Genie Agent with an attached volume, and a handful of Pages. This phase tests the build method. It's done when the artifacts and their intended relationships rebuild from Git in dev, relationship readback and benchmark results are recorded, and CorrDyn has reviewed the build.
 2. **Phase 2: Auto Distribution.** Floorplan days first, then landed cost.
 3. **Later.** Automated change proposals from daily scans of Databricks assets.
 

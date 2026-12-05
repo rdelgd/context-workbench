@@ -1,0 +1,12 @@
+{
+  "workspace_id": 4192082222593323,
+  "page": "pages/cdbeabc3-b9e9-4fcf-8383-8d9f3b2af5a4",
+  "relationships": {
+    "page_metric_view": {
+      "name": "pages/cdbeabc3-b9e9-4fcf-8383-8d9f3b2af5a4/asset-link-categories/RELATED_ASSETS/asset-links/bb987521-bd4c-4244-ba83-9c2ad530d4cc"
+    },
+    "page_genie_agent": {
+      "name": "pages/cdbeabc3-b9e9-4fcf-8383-8d9f3b2af5a4/asset-link-categories/RELATED_ASSETS/asset-links/d9adf061-70f3-4d57-aa8f-893c7509bc62"
+    }
+  }
+}
