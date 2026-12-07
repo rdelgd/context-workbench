@@ -23,7 +23,8 @@ def request(profile, method, path, body=None, missing_ok=False):
     result = subprocess.run(command, text=True, capture_output=True, check=False)
     if result.returncode:
         if missing_ok and re.search(
-            r"\b(?:NOT_FOUND|RESOURCE_DOES_NOT_EXIST|404 Not Found|Domain not found|Page not found)\b",
+            r"\b(?:NOT_FOUND|RESOURCE_DOES_NOT_EXIST|404 Not Found|Domain not found|Page not found|"
+            r"Knowledge page with id '[^']+' does not exist in account)\b",
             result.stderr,
             re.IGNORECASE,
         ):
@@ -99,7 +100,7 @@ def rebuild(profile, domain_id, tag_key):
 
 
 def lifecycle(profile, tag_key, domain_only):
-    domain_id = str(uuid4())
+    domain_id = f"adora-demo-{uuid4()}"
     domain_path = f"{DOMAINS}/{domain_id}"
     record("demo.domain_id", domain_id)
     domain = draft_domain(profile, domain_id, tag_key)
