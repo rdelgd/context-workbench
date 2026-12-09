@@ -47,3 +47,7 @@ Use `@/.reffy/reffyspec/AGENTS.md` to learn:
 Keep this managed block so `reffy init` can refresh the instructions.
 
 <!-- REFFYSPEC:END -->
+
+## Context engineering skills
+
+Use `.agents/skills/README.md` to select a repository-local skill for meaning review, asset binding/drift checks, deployment verification, Genie evaluation, or context optimization. Read the selected `SKILL.md` and its shared operating contract. These procedure scaffolds supplement the Reffy workflows above; they do not implement automated runners or grant workspace access.
