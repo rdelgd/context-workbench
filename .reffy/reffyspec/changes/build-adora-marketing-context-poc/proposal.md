@@ -2,7 +2,12 @@
 
 ## Why
 
-The December 3 Genie One baseline found inconsistent cost per offline purchase, missed Lexus Distribution spend, and unsupported campaign ownership inferred from Workday. DGTL-14738 uses Adora to test whether governed metrics, Pages, and a scoped Genie Agent can improve those answers and whether the data team can rebuild and maintain the context from Git. The December 4 check-in reports progress and decisions. Completion requires the follow-up build, benchmark, and review.
+The December 3 Genie One baseline found inconsistent cost per offline purchase, missed Lexus Distribution spend, and unsupported campaign ownership inferred from Workday. The Marketing POC uses Adora to test whether governed metrics, Pages, and a scoped Genie Agent can improve those answers and whether the data team can rebuild and maintain the context from Git. The December 4 check-in reports progress and decisions. Completion requires the follow-up build, benchmark, and review.
+
+## Jira tracking
+
+- [REQ-2200](https://servco.atlassian.net/browse/REQ-2200) is the official Jira request for Context Layer pre-flight. The Adora Marketing POC tests the build and validation approach in dev before it is applied to Auto Distribution.
+- [DGTL-14738](https://servco.atlassian.net/browse/DGTL-14738) tracks delivery of the Adora POC. Capture the Git rebuild steps and any manual work, Domain and Page lifecycle evidence, and benchmark results against this delivery ticket. Closing it and updating the v3 build guide satisfy the Marketing POC portion of REQ-2200; the broader Auto Distribution handoff has separate close conditions.
 
 ## What Changes
 
@@ -25,5 +30,5 @@ Affected capability is `build-adora-marketing-context-poc`. Expected implementat
 - [Marketing_POC_Friday_Readout_v2.md](../../../artifacts/Marketing_POC_Friday_Readout_v2.md) defines the artifact inventory, lifecycle demo, benchmark, decisions, and follow-up.
 - [Adora_Genie_One_Baseline_2026-12-03.md](../../../artifacts/Adora_Genie_One_Baseline_2026-12-03.md) preserves Arm A, the exact prompts, known issues, and evaluation caveats.
 - [adora_data_analysis_summary.md](../../../artifacts/adora_data_analysis_summary.md) informs KPI assessment with observed source grain, join fanout, and attribution caveats to verify against the selected dev source.
-- [REQ-2200.md](../../../artifacts/REQ-2200.md) establishes dev scope, ownership, Git rebuild expectations, and the handoff to Auto Distribution.
+- [REQ-2200.md](../../../artifacts/REQ-2200.md) records the pre-flight scope, Git rebuild expectations, and handoff context. Use the live Jira request above for current tracking.
 - [domain-first-context-workbench.md](../../../artifacts/domain-first-context-workbench.md) informs the Marketing directory and dependency boundaries.
