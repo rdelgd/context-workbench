@@ -57,7 +57,7 @@ Roberto Delgado owns discovery and engineering in Phase 1. CorrDyn owns the prim
 
 ```
 domains/        Domain definitions and governed tags
-metric_views/   Metric View YAML, deployed by a bundle-managed SQL job
+metric_views/   Canonical Metric View YAML; render SQL for deployment
 genie_agents/   Serialized Genie Agent configuration: instructions, example SQL, benchmarks
 pages/          One Markdown file per Page
 volumes/        Documents for Genie Agent volumes, or pointers to their sources

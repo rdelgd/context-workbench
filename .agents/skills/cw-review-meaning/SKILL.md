@@ -21,7 +21,7 @@ Read [the shared operating contract](../README.md#shared-operating-contract) bef
 
 ## Existing entry points
 
-Read README.md; domains/marketing/metric_views/adora-kpis.sql; domains/marketing/benchmarks/answer-key.md.
+Read README.md; domains/marketing/metric_views/adora-kpis.yaml; domains/marketing/benchmarks/answer-key.md.
 
 ## Implementation gaps
 
