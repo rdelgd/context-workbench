@@ -19,6 +19,17 @@ Read [the shared operating contract](../README.md#shared-operating-contract) bef
 6. Read back authored content and relationships using cw-verify-bindings. Run the applicable SQL validation and cw-evaluate-genie checks; distinguish deployment success from semantic correctness.
 7. Record revision, payload references, target, outcomes, manual work, and recovery options. Describe recovery as a new verified operation, not a guaranteed rollback.
 
+## Metric View workflow: author, render, deploy, validate
+
+1. **Author.** Keep the canonical Databricks YAML in the domain's `metric_views/` directory. Put upstream view or table DDL in `sources/` and read-only reconciliation queries in `validation/`. Do not check in a second hand-maintained definition as deployment SQL. If a formula, grain, or filter changes business meaning, use `cw-review-meaning` before treating it as approved.
+2. **Render locally.** Use the domain's renderer to bind the approved source and target identifiers and wrap the YAML in `CREATE OR REPLACE VIEW … WITH METRICS LANGUAGE YAML`. Preserve YAML indentation and inspect the rendered DDL before submitting it. For a layout- or format-only refactor, compare the actual before/after renderer output byte for byte using the same bindings. Rendering is a local check and does not create a Unity Catalog object.
+3. **Deploy only when authorized.** Confirm the effective identity, workspace, warehouse, and target identifiers. Inspect what upstream DDL would create or replace and apply it first only if needed and authorized. Submit the rendered statement unchanged to the target SQL warehouse, verify successful execution, and read back the deployed Metric View against the rendered definition and target bindings. Record the Git revision, target and statement ID.
+4. **Validate after deployment.** Run the domain's read-only checks on the same target and compare key results with an independently checked source slice or expected result. Record the data window, expectation, and any mismatch. For Adora, include spend on zero-purchase days when reconciling cost per offline purchase. A successful deployment is not evidence that the KPI is correct.
+
+Report **Rendered**, **Deployed**, and **Validated** separately. Mark unperformed live checks as **not run**. If the YAML renders but no statement was submitted, do not claim a live change; if execution succeeds but reconciliation fails, record the mismatch rather than reporting validation as passed.
+
+For the Adora example, use the [Marketing build order](../../../domains/marketing/README.md#build-order), [canonical YAML](../../../domains/marketing/metric_views/adora-kpis.yaml), [upstream view SQL](../../../domains/marketing/sources/adora-poc-source.sql), and [reconciliation SQL](../../../domains/marketing/validation/validate-adora-poc-kpis.sql).
+
 ## Existing entry points
 
 Read domains/marketing/README.md; domains/marketing/deploy/render_assets.py; domains/marketing/deploy/domain_pages.py; domains/marketing/validation/validate-adora-poc-kpis.sql.
