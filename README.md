@@ -53,17 +53,27 @@ The full plan is in *Implementing the Context Layer with Auto Distribution* (v3,
 
 Roberto Delgado owns discovery and engineering in Phase 1. CorrDyn owns the primary tables. Data stewards in each business area take over confirming meaning in later phases, once earlier phases show the method works. MANAGE PAGES on each Domain is limited to the data team.
 
-## Repository layout (proposed for Phase 1)
+## Repository layout
 
+The current build lives under `domains/marketing/`. It is a concrete example for future domains, not a required layout for work that has not been implemented yet.
+
+```text
+.agents/skills/               Repository-local engineering procedures
+.reffy/                       Design notes, planning, and build evidence
+domains/
+  marketing/                  Adora Marketing proof of concept
+    domain/                   Databricks Domain definition and governed tag binding
+    pages/                    Markdown sources for Databricks Pages
+    metric_views/             Canonical Metric View YAML; render SQL for deployment
+    sources/                  Upstream source-view SQL
+    validation/               Read-only SQL to reconcile deployed results
+    genie_agents/             Genie Agent configuration
+    volumes/                  Agent document sources and retrieval evidence
+    benchmarks/               Questions and independent expected answers
+    deploy/                   Renderers, build scripts, and target bindings
 ```
-domains/        Domain definitions and governed tags
-metric_views/   Canonical Metric View YAML; render SQL for deployment
-genie_agents/   Serialized Genie Agent configuration: instructions, example SQL, benchmarks
-pages/          One Markdown file per Page
-volumes/        Documents for Genie Agent volumes, or pointers to their sources
-definitions/    Approval history and bindings
-.reffy/         Design notes and planning
-```
+
+See the [Marketing build order](domains/marketing/README.md#build-order) for how those artifacts fit together and the [deployment skill](.agents/skills/cw-deploy-context/SKILL.md) for the author, render, deploy, and validate workflow.
 
 ## Terms
 
