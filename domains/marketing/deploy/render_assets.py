@@ -50,9 +50,19 @@ def main():
     if args.asset == "metric-view":
         if args.metric_view == args.source:
             parser.error("The Metric View and source must have different names")
-        template = (ROOT / "metric_views/adora-kpis.sql").read_text()
-        rendered = template.replace("__METRIC_VIEW__", sql_identifier(args.metric_view))
-        rendered = rendered.replace("__ADORA_SOURCE__", sql_identifier(args.source))
+        definition = (ROOT / "metric_views/adora-kpis.yaml").read_text(encoding="utf-8")
+        definition = definition.replace("__ADORA_SOURCE__", sql_identifier(args.source))
+        if not definition.endswith("\n"):
+            definition += "\n"
+        # Preserve the authored YAML indentation when embedding it in the DDL.
+        rendered = (
+            f"CREATE OR REPLACE VIEW {sql_identifier(args.metric_view)}\n"
+            "WITH METRICS\n"
+            "LANGUAGE YAML\n"
+            "AS $$\n"
+            f"{definition}"
+            "$$;\n"
+        )
     else:
         config = json.loads((ROOT / "genie_agents/adora.json").read_text())
         sources = config["data_sources"]

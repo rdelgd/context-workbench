@@ -1,7 +1,3 @@
-CREATE OR REPLACE VIEW __METRIC_VIEW__
-WITH METRICS
-LANGUAGE YAML
-AS $$
 version: 1.1
 source: "__ADORA_SOURCE__"
 comment: "Provisional dev metrics for Adora Meta campaign performance."
@@ -35,4 +31,3 @@ measures:
   - name: cost_per_offline_purchase
     expr: MEASURE(spend) / NULLIF(MEASURE(attributed_offline_purchases), 0)
     comment: "Total spend divided by attributed offline purchases for the same slice, including zero-purchase days."
-$$;
