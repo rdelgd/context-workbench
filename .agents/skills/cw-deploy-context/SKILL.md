@@ -21,7 +21,7 @@ Read [the shared operating contract](../README.md#shared-operating-contract) bef
 
 ## Existing entry points
 
-Read domains/marketing/README.md; domains/marketing/deploy/render_assets.py; domains/marketing/deploy/domain_pages.py; domains/marketing/metric_views/validate-adora-poc-kpis.sql.
+Read domains/marketing/README.md; domains/marketing/deploy/render_assets.py; domains/marketing/deploy/domain_pages.py; domains/marketing/validation/validate-adora-poc-kpis.sql.
 
 ## Implementation gaps
 
