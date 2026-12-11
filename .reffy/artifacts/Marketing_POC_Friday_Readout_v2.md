@@ -78,19 +78,17 @@ From the Genie One baseline (Dec 3):
 - **Naming convention dropped $20.7K.** Asked Distribution vs. Retail, Genie said Lexus ran no Distribution campaigns; two Lexus "DTR_Dist" campaigns spent $20,689 in November. Case for Pages on campaign naming conventions.
 - **Workday reachable through Genie One.** To answer "Keith's team," Genie queried employee records and attributed all live campaigns to one team with no ownership data. Need to confirm business users' entitlements can't reach Workday or raw marketing tables.
 
+**Dec 10 follow-up.** The checked-in November KPI reconciliation passed on Hawaii dev against Git revision `fa8a1f5` and the source data available at run time. It checked 29 campaigns and found zero cost mismatches. Fourteen campaigns had a defined purchase cost and spend on zero-purchase days, and 14 had no defined purchase cost. This verifies the Metric View calculation against the provisional source for November. The scored Q4/Q9 comparison, Lexus classification, and business-user entitlement checks are still open. [Validation SQL](../../domains/marketing/validation/validate-adora-poc-kpis.sql) · [Databricks query history](https://adb-4192082222593323.3.azuredatabricks.net/sql/history/01f1f4f7-e12e-1ce8-b59b-81eecd3e7c4d?o=4192082222593323)
+
 ## 6. Decisions needed
 
-**Marketing confirmation.** Who in Marketing confirms the Pages before Marketing keeps using them? Pages take precedence over Genie's learned knowledge, so unconfirmed content overrides answers once it leaves dev.
+Decision status as of Dec 10, 2026. Roberto Delgado is the POC delivery assignee and the follow-up contact for the open decisions below. [DGTL-14738](https://servco.atlassian.net/browse/DGTL-14738)
 
-Owner: ____________________
-
-**Promotion path.** Who promotes from dev to the BA workspace, and when?
-
-Owner / timing: ____________________
-
-**Close date.** Target close date for DGTL-14738.
-
-Date: ____________________
+| Decision | Status | Follow up with |
+| --- | --- | --- |
+| Marketing Page confirmation | Open. Jira calls for a named Marketing contact before use beyond dev. The approver is still unassigned in the evidence reviewed. | Roberto Delgado to confirm the Marketing approver. |
+| BA promotion owner and timing | Open. Jira scopes BA promotion to a later release. The owner and timing remain unresolved. | Roberto Delgado to confirm the owner and timing for the later release. |
+| DGTL-14738 target close date | Open. Jira shows Backlog with no due date. The clean rebuild, benchmark, CorrDyn review, and v3 update determine closure. | Roberto Delgado to set the target date once the remaining work is scheduled. |
 
 ## 7. Kill criteria
 

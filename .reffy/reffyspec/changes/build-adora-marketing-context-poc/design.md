@@ -32,9 +32,26 @@ Agree a versioned answer key using the Adora KPI documentation and source checks
 
 Use an approved representative business-user identity or effective-entitlements evidence for the access check. Verify access to the intended Marketing surface and verify that Workday and raw marketing objects are inaccessible through Genie One. Record the scope tested and escalate any exposure. Keep employee data out of the evidence.
 
+## Platform tests after the Adora rebuild
+
+Use the clean Adora rebuild and the existing single-item lifecycle result as the baseline. For Domain batch create, establish which interface the selected dev workspace supports. Use disposable, uniquely named inputs and compare pre-run state, successful creation, exact replay, mixed valid/invalid results, and final cleanup. Record per-item errors and whether a failure leaves partial results. If the platform lacks a native batch operation, document the gap and label any client-side orchestration separately.
+
+Use a draft Knowledge Page with representative Markdown and an approved test image. Compare source Markdown, API readback, and the rendered workspace Page. Capture a sanitized screenshot and document any formatting or image restrictions. Test Page retrieval in a fresh conversation with a confirmed owner identity and record the surface, Page visibility, and citation target. Treat the managed Volume citations as evidence for the document source only.
+
+Compare a central Unity Catalog context schema with the existing business-owned catalog and schema layout. Use DVAA naming standards, current inventory, grants, and a cross-domain reference to show who owns, can edit, and can use each asset under both options. Record business ownership as the working hypothesis pending the comparison and review.
+
+Use a concrete November spend/CTR slice for the Agent SQL example, with different wording and scope from the scored benchmark. Validate the result independently with total clicks divided by total impressions. Run a separate held-out probe that asks about campaign-level lead attribution and expects an honest gap. Pin the data cut, window, and Agent revision. Evaluate numeric accuracy and Page citations as distinct observations. For any cross-configuration comparison, keep the Agent examples fixed between B and C.
+
+## Marketing expansion and reuse
+
+Map business areas and priorities from authorized existing Notion documentation. Keep source links with each draft Page and label provisional names, owners, and inferred KPI meanings. Prioritize Metric View candidates by business question, source readiness, ownership, and meaning review. Keep a review decision for each candidate before implementing its definition.
+
+Exercise the relevant repository workflows during the clean rebuild and follow-up, and record the procedure, observed result, and evidence. Record hands-on time, blocked time, and rework by stage so estimates distinguish build effort from elapsed time. Put sanitized templates and tests in Git for wider Servco and SPARK use. Retain internal sources and observations in their authorized locations.
+
 ## Inputs to resolve during implementation
 
 - Selected dev profile and catalog, schema, and warehouse. Confirm Domain/Page API access and the data-team Page-management group.
 - Governed Adora source, KPI reference, source grain, eligible spend rules, and date or ranking defaults. Confirm the three marketing-arm names and working source material.
 - James Murtha's Volume and document inventory. Identify a representative business-user test identity and the owner of any access remediation.
 - Source and edit access for *Implementing the Context Layer with Auto Distribution* v3. Record who can confirm Marketing Pages, the BA promotion owner and timing, and the proposed DGTL-14738 close date.
+- DVAA naming guidance, current Unity Catalog inventory, authorized Marketing Notion sources, suitable disposable dev fixtures, and the tracking and sharing destinations for the wider Marketing and SPARK work.

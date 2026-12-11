@@ -2,7 +2,7 @@
 
 - [ ] 1.1 Confirm the dev workspace/profile, target bindings, permissions and feature availability. Identify a representative business-user identity for entitlement verification.
 - [ ] 1.2 Obtain the governed Adora source, KPI guidance, and Adora and marketing-arm documentation. Confirm James Murtha's Volume/document handoff and route source or modeling gaps to data engineering.
-- [ ] 1.3 Set up `domains/marketing/` with source definitions, target bindings, and a runbook that identifies dependencies and manual steps.
+- [x] 1.3 Set up `domains/marketing/` with source definitions, target bindings, and a runbook that identifies dependencies and manual steps. [Marketing build runbook](../../../../domains/marketing/README.md)
 
 ## 2. Build and prove the assets
 
@@ -23,6 +23,21 @@
 ## 4. Report, review, and hand off
 
 - [ ] 4.1 Complete the December 4 readout with a one-sentence headline, asset and lifecycle evidence, three-arm status and caveats, key findings, decisions, and next-week actions. Attach the agreed questions if C is pending.
-- [ ] 4.2 Record the Marketing confirmation owner, BA promotion owner/timing, and DGTL-14738 target close date, or mark each unresolved decision and identify the person to follow up with.
+- [x] 4.2 Record the Marketing confirmation owner, BA promotion owner/timing, and DGTL-14738 target close date, or mark each unresolved decision and identify the person to follow up with. [Decision status and follow-up contacts](../../../artifacts/Marketing_POC_Friday_Readout_v2.md#6-decisions-needed)
 - [ ] 4.3 Finish remaining assets and the full three-arm benchmark, obtain CorrDyn's build review, and update the v3 build steps with lessons and manual operations.
 - [ ] 4.4 Attach the final evidence and documented reassessment outcomes to DGTL-14738 and record closure once the build, evaluation, review, and v3 update are complete.
+
+## 5. Extend pre-flight testing after the clean Adora rebuild
+
+- [ ] 5.1 Use the completed single-item REST lifecycle as a baseline. Verify supported Domain create, read, update, and delete operations on disposable dev fixtures, then test batch create with valid inputs, exact replay, and a mixed valid/invalid batch. Record IDs, errors, duplicates or partial results, supported interfaces, and cleanup readback.
+- [ ] 5.2 Create a disposable draft Knowledge Page fixture with headings, lists, a table, a link, and an image. Compare submitted Markdown, API readback, and a sanitized workspace screenshot. Record supported and unsupported formatting. In a fresh conversation on the selected owner surface, test whether Genie cites the Knowledge Page and record the result separately from the Volume probe.
+- [ ] 5.3 Review DVAA naming rules and the current Unity Catalog inventory. Compare a central context schema with a business-owned layout using asset ownership, grants, edit rights, naming, and one cross-domain example. Record the recommendation and decision status before any migration work.
+- [ ] 5.4 Version SQL examples for Adora spend and CTR using a fixed November slice. Verify with independent SQL on a pinned data cut. Add a held-out missing-lead-attribution probe and verify that the Agent explains the gap. Record the Agent revision, SQL evidence, and accuracy separately from Page citation results. If the Agent changes after B/C, record the revision and rerun the affected comparison under matching settings.
+
+## 6. Extend Marketing and capture reuse evidence
+
+- [ ] 6.1 Inventory existing Marketing documentation in Notion and map the business areas, priorities, candidate owners, and evidence. Mark inferred or conflicting findings as provisional and record gaps for Marketing review.
+- [ ] 6.2 Extend the dev Marketing Domain with draft Pages for the documented business areas and key priorities. Record source links, draft status, owner confirmation needs, and dev readback for each Page.
+- [ ] 6.3 Prioritize Metric View candidates from explicit KPIs and implied project measures. Record the business question, proposed definition, grain, candidate source and owner, approval status, and blockers. Identify Adora coverage to extend and agree which candidates are ready to implement.
+- [ ] 6.4 Exercise applicable Context Workbench skills during the Adora rebuild and follow-up work. Capture workflow outcomes and hours spent hands-on, blocked, and on rework by stage. Use the observations to estimate effort for another domain or business area and record assumptions and gaps.
+- [ ] 6.5 Prepare sanitized, reusable templates and test cases in Git for wider Servco and SPARK use. Confirm how the wider Marketing work and handoff will be tracked with the delivery owner.

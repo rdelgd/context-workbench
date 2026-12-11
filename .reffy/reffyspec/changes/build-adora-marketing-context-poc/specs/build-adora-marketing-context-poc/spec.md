@@ -124,3 +124,54 @@ DGTL-14738 SHALL capture final asset and benchmark evidence, a CorrDyn build rev
 
 - **WHEN** the outstanding assets and the full three-arm benchmark are complete, CorrDyn has reviewed the build, and the v3 build steps have been updated
 - **THEN** the ticket records closure and links to the final results, open ownership and promotion decisions, and any required reassessment for Auto Distribution
+
+### Requirement: Verify Domain batch behavior and Knowledge Page presentation
+
+After the clean Adora rebuild, the pre-flight SHALL exercise the complete disposable Domain lifecycle, assess the supported batch creation interface, and verify how representative Knowledge Page Markdown renders and is retrieved in dev.
+
+#### Scenario: Exercise Domain batch creation and retries
+
+- **GIVEN** a verified single-item lifecycle baseline and disposable dev inputs
+- **WHEN** the build tests a valid batch, replays the same input, and submits a batch containing an invalid item
+- **THEN** the evidence records the interface, per-item outcomes, partial creation, duplicate behavior, and verified cleanup
+- **AND** any unavailable native capability is recorded with the evidence and a separately identified workaround if tested
+
+#### Scenario: Render and retrieve a draft Knowledge Page
+
+- **WHEN** a draft Page fixture combines headings, lists, a table, a link, and an image
+- **THEN** API readback and a workspace screenshot show the Markdown and image behavior
+- **AND** a separate fresh owner conversation records whether the specific Knowledge Page was cited and which surface and visibility were tested
+
+### Requirement: Evaluate Unity Catalog placement and Adora SQL examples
+
+The pre-flight SHALL record a Unity Catalog layout recommendation and version independently validated SQL examples for the scoped Adora Agent.
+
+#### Scenario: Compare asset placement and ownership
+
+- **WHEN** the team compares a central context schema and a business-owned layout against DVAA standards and the existing inventory
+- **THEN** a cross-domain example shows asset placement, ownership, grants, and edit rights in both layouts
+- **AND** the recommendation records its rationale, open questions, and review status before migration
+
+#### Scenario: Validate examples and a held-out attribution gap
+
+- **GIVEN** a fixed November data cut and date window
+- **WHEN** the team checks spend and CTR using independent SQL and runs a held-out campaign cost-per-lead probe
+- **THEN** the results show numeric agreement or a discrepancy, and whether the Agent explains the missing campaign-level lead attribution
+- **AND** the evidence records the Agent revision and distinguishes SQL accuracy from Page citation outcomes
+
+### Requirement: Expand draft Marketing context and document reuse
+
+The pre-flight SHALL extend the dev Marketing Domain with sourced draft Pages, prioritize Metric View candidates, and capture evidence that informs effort estimates and reuse across Servco and SPARK.
+
+#### Scenario: Derive draft context and KPI candidates from existing documentation
+
+- **GIVEN** authorized Marketing documentation in Notion and the recorded Adora rebuild evidence
+- **WHEN** the team maps Marketing business areas, priorities, and explicit or implied KPIs
+- **THEN** the dev Domain has sourced draft Pages for the documented areas and key priorities, with readback and approval status
+- **AND** the candidate list records definition, grain, source, owner, and approval gaps, including proposed Adora coverage extensions
+
+#### Scenario: Record effort and prepare reusable material
+
+- **WHEN** the team exercises the relevant Context Workbench workflows during the rebuild and follow-up
+- **THEN** the evidence records workflow outcomes and hands-on, blocked, and rework hours by stage, with assumptions for estimating another domain
+- **AND** Git contains sanitized reusable templates and tests for the wider Servco and SPARK teams

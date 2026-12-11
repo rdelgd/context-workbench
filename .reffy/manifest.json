@@ -1,7 +1,7 @@
 {
   "version": 1,
   "created_at": "2026-11-24T21:41:14.752Z",
-  "updated_at": "2026-12-11T00:35:40.689Z",
+  "updated_at": "2026-12-11T01:44:42.831Z",
   "project_id": "context-workbench",
   "workspace_ids": [
     "nuveris-v1"
@@ -13,10 +13,10 @@
       "filename": "genie-ontology-context-workbench.md",
       "kind": "note",
       "mime_type": "text/markdown",
-      "size_bytes": 6255,
+      "size_bytes": 6284,
       "tags": [],
       "created_at": "2026-11-24T21:42:11.426Z",
-      "updated_at": "2026-11-25T01:08:31.154Z"
+      "updated_at": "2026-12-09T21:09:46.037Z"
     },
     {
       "id": "5b09e1eb-14b4-4d70-b236-93ff04bd0bf8",
@@ -24,10 +24,10 @@
       "filename": "databricks-genie-context-accelerators.md",
       "kind": "note",
       "mime_type": "text/markdown",
-      "size_bytes": 4078,
+      "size_bytes": 4104,
       "tags": [],
       "created_at": "2026-11-24T21:51:12.869Z",
-      "updated_at": "2026-11-24T21:51:12.869Z"
+      "updated_at": "2026-12-09T21:09:46.034Z"
     },
     {
       "id": "5ae462e1-121c-41f7-b559-bfc54475ade2",
@@ -35,10 +35,10 @@
       "filename": "dreaming-over-databricks-assets.md",
       "kind": "note",
       "mime_type": "text/markdown",
-      "size_bytes": 4143,
+      "size_bytes": 4164,
       "tags": [],
       "created_at": "2026-11-25T00:42:19.415Z",
-      "updated_at": "2026-11-25T00:42:19.415Z"
+      "updated_at": "2026-12-09T21:09:46.036Z"
     },
     {
       "id": "e81ca2d5-49ae-4bcc-9fe5-ede7d8366b8c",
@@ -46,10 +46,10 @@
       "filename": "REQ-2200.md",
       "kind": "note",
       "mime_type": "text/markdown",
-      "size_bytes": 6248,
+      "size_bytes": 6346,
       "tags": [],
       "created_at": "2026-12-03T22:46:57.060Z",
-      "updated_at": "2026-12-04T00:48:39.095Z",
+      "updated_at": "2026-12-09T21:09:46.032Z",
       "related_changes": [
         "build-adora-marketing-context-poc"
       ],
@@ -66,10 +66,10 @@
       "filename": "domain-first-context-workbench.md",
       "kind": "note",
       "mime_type": "text/markdown",
-      "size_bytes": 4991,
+      "size_bytes": 5024,
       "tags": [],
       "created_at": "2026-12-03T22:51:32.977Z",
-      "updated_at": "2026-12-04T00:48:39.095Z",
+      "updated_at": "2026-12-09T21:09:46.035Z",
       "related_changes": [
         "build-adora-marketing-context-poc"
       ],
@@ -86,10 +86,10 @@
       "filename": "Adora_Genie_One_Baseline_2026-12-03.md",
       "kind": "note",
       "mime_type": "text/markdown",
-      "size_bytes": 15511,
+      "size_bytes": 15652,
       "tags": [],
       "created_at": "2026-12-03T23:07:12.661Z",
-      "updated_at": "2026-12-04T00:48:39.095Z",
+      "updated_at": "2026-12-09T21:09:46.029Z",
       "related_changes": [
         "build-adora-marketing-context-poc"
       ],
@@ -106,10 +106,10 @@
       "filename": "Marketing_POC_Friday_Readout_v2.md",
       "kind": "note",
       "mime_type": "text/markdown",
-      "size_bytes": 11174,
+      "size_bytes": 12524,
       "tags": [],
       "created_at": "2026-12-03T23:18:25.170Z",
-      "updated_at": "2026-12-07T19:43:53.064Z",
+      "updated_at": "2026-12-11T00:15:29.245Z",
       "related_changes": [
         "build-adora-marketing-context-poc"
       ],
@@ -126,10 +126,10 @@
       "filename": "adora_data_analysis_summary.md",
       "kind": "note",
       "mime_type": "text/markdown",
-      "size_bytes": 7185,
+      "size_bytes": 7313,
       "tags": [],
       "created_at": "2026-12-04T00:56:13.931Z",
-      "updated_at": "2026-12-04T00:56:13.931Z"
+      "updated_at": "2026-12-09T21:09:46.033Z"
     },
     {
       "id": "7b1bd180-3843-40e6-815a-bb7c9c73f985",
@@ -137,10 +137,10 @@
       "filename": "context-workbench-workflow-skills.md",
       "kind": "note",
       "mime_type": "text/markdown",
-      "size_bytes": 3889,
+      "size_bytes": 3911,
       "tags": [],
       "created_at": "2026-12-10T21:00:19.315Z",
-      "updated_at": "2026-12-10T21:00:19.315Z"
+      "updated_at": "2026-12-10T21:39:21.102Z"
     },
     {
       "id": "3fc909d0-87ff-49fb-92d1-456f0e7ca725",
@@ -148,10 +148,21 @@
       "filename": "context-layer-work-log-001.md",
       "kind": "note",
       "mime_type": "text/markdown",
-      "size_bytes": 4920,
+      "size_bytes": 4955,
       "tags": [],
       "created_at": "2026-12-11T00:18:56.793Z",
-      "updated_at": "2026-12-11T00:35:39.891Z"
+      "updated_at": "2026-12-11T00:37:54.283Z"
+    },
+    {
+      "id": "71fd9d7b-cf8e-42c4-9ae3-a967c10858f0",
+      "name": "Genie_One_Ontology_Coverage_Baseline_2026 12 10",
+      "filename": "Genie_One_Ontology_Coverage_Baseline_2026-12-10.md",
+      "kind": "note",
+      "mime_type": "text/markdown",
+      "size_bytes": 7995,
+      "tags": [],
+      "created_at": "2026-12-11T01:44:42.829Z",
+      "updated_at": "2026-12-11T01:44:42.829Z"
     }
   ]
 }

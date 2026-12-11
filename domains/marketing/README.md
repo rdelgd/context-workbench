@@ -17,6 +17,13 @@ This directory holds the build inputs for DGTL-14738. The target is the Hawaii d
 
 The Domain and Adora Page were created and read back as drafts. The Dec 4 Adora Page readback matched Git and returned `pages/cdbeabc3-b9e9-4fcf-8383-8d9f3b2af5a4`. The three marketing-arm drafts are available in Git. Dev source discovery found raw and foreign copies of Adora. Roberto approved the raw-backed provisional view for the POC. [Genie source discovery](https://adb-4192082222593323.3.azuredatabricks.net/one/chat/threads/a9c35cbd5e48499ca4ea4d811859d017?o=4192082222593323)
 
+## Prerequisites and manual steps
+
+- Record the Git revision and confirm the Databricks CLI OAuth profile `hawaii-dev-workspace` resolves to workspace `4192082222593323`. Verify the effective identity with `databricks current-user me --profile hawaii-dev-workspace`. The build helpers use the Python standard library and the Databricks CLI.
+- Confirm access to the approved dev source and SQL warehouse, the governed tag policy and Domain, and the target Unity Catalog objects and Genie Agent. For a clean target, obtain the governed tag policy and provision or rebind the managed Volume with the approved KPI documents before attaching it. [Volume inventory and retrieval evidence](volumes/README.md)
+- Keep the POC Pages in draft and record the scope of the data team's `MANAGE PAGES` access. Use the workspace UI to inventory Page links added outside the build, since the API readback covers only link IDs in the receipt.
+- On Windows, run the Python helpers with `python -X utf8` to decode Databricks CLI responses as UTF-8. For example, `python -X utf8 -B domains/marketing/deploy/relationships.py verify --profile hawaii-dev-workspace --receipt domains/marketing/deploy/relationships.dev.receipt.json` reads back the existing dev bindings.
+
 ## Build order
 
 1. Resolve the bindings and check effective access. Use the approved Adora source to confirm the activity grain and the candidate columns against the [data analysis](../../.reffy/artifacts/adora_data_analysis_summary.md). Keep creative attributes out of the initial view until the join and format mapping are checked.
